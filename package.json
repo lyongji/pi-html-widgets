@@ -1,0 +1,38 @@
+{
+  "name": "pi-html-widgets",
+  "version": "0.1.0",
+  "description": "Pi HTML 小组件扩展：在 Pi Web 面板中展示、交互并持久化不可信 HTML 与 JSON 状态",
+  "type": "module",
+  "license": "MIT",
+  "author": "lyongji",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lyongji/pi-html-widgets.git"
+  },
+  "scripts": {
+    "test": "node tests/store.mjs && node tests/link.mjs",
+    "test:card": "node tests/card.mjs"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-web"
+  ],
+  "files": [
+    "index.ts",
+    "store.ts",
+    "web/card.ts",
+    "skills/pi-html-widgets/SKILL.md",
+    "DESIGN.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
